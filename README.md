@@ -104,7 +104,13 @@ On the 158 test questions. *Grounded* = correct answer with all required evidenc
 - **Recovery vs clean:** +2.5 points, not statistically significant (95% CI −2.7 to +7.6).
 - **Complex questions remain hard:** the best model solves 3 of 18.
 
-More figures and per-family results are in [`notebooks/results.ipynb`](notebooks/results.ipynb) and [`docs/figures/`](docs/figures/).
+By question type, SFT nearly solves single-lookup types (CBC panel, blood pressure, inpatient conditions), while follow-up and time-window types (discharge follow-up, CBC change, renal follow-up) stay at or near zero for every system:
+
+<p align="center">
+  <img src="docs/figures/4-test-by-family.png" width="65%" alt="Test grounded accuracy by question family">
+</p>
+
+More figures are in [`notebooks/results.ipynb`](notebooks/results.ipynb) and [`docs/figures/`](docs/figures/).
 
 ---
 
