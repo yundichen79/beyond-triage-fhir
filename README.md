@@ -93,8 +93,8 @@ On the 158 test questions. *Grounded* = correct answer with all required evidenc
 | **SFT, recovery** | **60.1%** | 4.2 | 23.4K |
 
 <p align="center">
-  <img src="docs/figures/1-test-accuracy.png" width="48%" alt="Test grounded accuracy">
   <img src="docs/figures/3-test-by-difficulty.png" width="48%" alt="Test grounded accuracy by difficulty">
+  <img src="docs/figures/9-test-tool-calls.png" width="48%" alt="Test tool calls per question by difficulty">
 </p>
 
 ### 💡 Key findings
